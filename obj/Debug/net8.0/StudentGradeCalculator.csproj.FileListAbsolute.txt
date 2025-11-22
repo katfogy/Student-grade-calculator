@@ -1,0 +1,14 @@
+C:\Users\Administrator\source\repos\StudentGradeCalculator\bin\Debug\net8.0\StudentGradeCalculator.exe
+C:\Users\Administrator\source\repos\StudentGradeCalculator\bin\Debug\net8.0\StudentGradeCalculator.deps.json
+C:\Users\Administrator\source\repos\StudentGradeCalculator\bin\Debug\net8.0\StudentGradeCalculator.runtimeconfig.json
+C:\Users\Administrator\source\repos\StudentGradeCalculator\bin\Debug\net8.0\StudentGradeCalculator.dll
+C:\Users\Administrator\source\repos\StudentGradeCalculator\bin\Debug\net8.0\StudentGradeCalculator.pdb
+C:\Users\Administrator\source\repos\StudentGradeCalculator\obj\Debug\net8.0\StudentGradeCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\source\repos\StudentGradeCalculator\obj\Debug\net8.0\StudentGradeCalculator.AssemblyInfoInputs.cache
+C:\Users\Administrator\source\repos\StudentGradeCalculator\obj\Debug\net8.0\StudentGradeCalculator.AssemblyInfo.cs
+C:\Users\Administrator\source\repos\StudentGradeCalculator\obj\Debug\net8.0\StudentGradeCalculator.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\StudentGradeCalculator\obj\Debug\net8.0\StudentGradeCalculator.dll
+C:\Users\Administrator\source\repos\StudentGradeCalculator\obj\Debug\net8.0\refint\StudentGradeCalculator.dll
+C:\Users\Administrator\source\repos\StudentGradeCalculator\obj\Debug\net8.0\StudentGradeCalculator.pdb
+C:\Users\Administrator\source\repos\StudentGradeCalculator\obj\Debug\net8.0\StudentGradeCalculator.genruntimeconfig.cache
+C:\Users\Administrator\source\repos\StudentGradeCalculator\obj\Debug\net8.0\ref\StudentGradeCalculator.dll
